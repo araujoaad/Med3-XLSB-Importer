@@ -1,0 +1,64 @@
+{
+  "profile_name": "Modelo base fornecido - por validar",
+  "destination_sheet": "Introducao de Dados",
+  "anchor_label": "Levantamento Dimensional",
+  "anchor_search_column": "A",
+  "anchor_expected_row": 143,
+  "enabled": false,
+  "status": "MAPPING_PENDING_VALIDATION",
+  "notes": [
+    "A estrutura do destino depende de dados preenchidos antes do levantamento dimensional.",
+    "Não assumir que a linha 143 ou as linhas das tabelas são fixas noutras versões.",
+    "Não escrever até todos os destinos e eventos VBA estarem validados."
+  ],
+  "sections": {
+    "Espacos e pe-direito": {
+      "enabled": false,
+      "status": "pending"
+    },
+    "Paredes exteriores": {
+      "enabled": false,
+      "status": "pending"
+    },
+    "Envidracados exteriores": {
+      "enabled": false,
+      "status": "pending"
+    },
+    "Portas exteriores": {
+      "enabled": false,
+      "status": "pending"
+    },
+    "Coberturas e pavimentos exteriores": {
+      "enabled": false,
+      "status": "pending"
+    },
+    "Paredes para ENU": {
+      "enabled": false,
+      "status": "pending"
+    },
+    "Portas para ENU": {
+      "enabled": false,
+      "status": "pending"
+    },
+    "Pavimentos para ENU": {
+      "enabled": false,
+      "status": "pending"
+    },
+    "Coberturas para ENU": {
+      "enabled": false,
+      "status": "pending"
+    },
+    "Envidracados para ENU": {
+      "enabled": false,
+      "status": "pending"
+    },
+    "Terreno": {
+      "enabled": false,
+      "status": "pending"
+    },
+    "PTL's": {
+      "enabled": false,
+      "status": "pending"
+    }
+  }
+}
