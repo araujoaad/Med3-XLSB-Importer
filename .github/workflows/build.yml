@@ -1,0 +1,35 @@
+
+name: Compilar Med3 Importer
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: windows-latest
+
+    steps:
+      - name: Descarregar codigo
+        uses: actions/checkout@v4
+
+      - name: Instalar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Compilar EXE
+        run: |
+          pyinstaller --noconfirm --clean --onefile --windowed --name Med3Importer --add-data "config;config" src/main.py
+
+      - name: Disponibilizar EXE
+        uses: actions/upload-artifact@v4
+        with:
+          name: Med3Importer-Windows
+          path: dist/Med3Importer.exe
